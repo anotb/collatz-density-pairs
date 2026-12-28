@@ -1,0 +1,77 @@
+module
+public import D37BillTable
+public import D37DyadStore
+
+@[expose] public section
+namespace CollatzLocal.Dyad.Debit
+set_option maxHeartbeats 30000000
+set_option maxRecDepth 8192
+
+private theorem ok0615y0 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 0) i = true := by decide +kernel
+private theorem ok0615y1 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 1) i = true := by decide +kernel
+private theorem ok0615y2 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 2) i = true := by decide +kernel
+private theorem ok0615y3 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 3) i = true := by decide +kernel
+private theorem ok0615y4 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 4) i = true := by decide +kernel
+private theorem ok0615y5 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 5) i = true := by decide +kernel
+private theorem ok0615y6 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 6) i = true := by decide +kernel
+private theorem ok0615y7 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 7) i = true := by decide +kernel
+private theorem ok0615y8 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 8) i = true := by decide +kernel
+private theorem ok0615y9 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 9) i = true := by decide +kernel
+private theorem ok0615y10 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 10) i = true := by decide +kernel
+private theorem ok0615y11 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 11) i = true := by decide +kernel
+private theorem ok0615y12 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 12) i = true := by decide +kernel
+private theorem ok0615y13 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 13) i = true := by decide +kernel
+private theorem ok0615y14 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 14) i = true := by decide +kernel
+private theorem ok0615y15 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 15) i = true := by decide +kernel
+private theorem ok0615y16 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 16) i = true := by decide +kernel
+private theorem ok0615y17 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 17) i = true := by decide +kernel
+private theorem ok0615y18 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 18) i = true := by decide +kernel
+private theorem ok0615y19 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 19) i = true := by decide +kernel
+private theorem ok0615y20 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 20) i = true := by decide +kernel
+private theorem ok0615y21 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 21) i = true := by decide +kernel
+private theorem ok0615y22 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 22) i = true := by decide +kernel
+private theorem ok0615y23 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 23) i = true := by decide +kernel
+private theorem ok0615y24 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 24) i = true := by decide +kernel
+private theorem ok0615y25 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 25) i = true := by decide +kernel
+private theorem ok0615y26 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 26) i = true := by decide +kernel
+private theorem ok0615y27 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 27) i = true := by decide +kernel
+private theorem ok0615y28 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 28) i = true := by decide +kernel
+private theorem ok0615y29 : ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested 29) i = true := by decide +kernel
+
+theorem row0615 : ∀ u < 30, ∀ i < 1024, paid prices costs (6-5 : Int) (tested 15) (tested u) i = true := by
+  intro u hu
+  have h : u = 0 ∨ u = 1 ∨ u = 2 ∨ u = 3 ∨ u = 4 ∨ u = 5 ∨ u = 6 ∨ u = 7 ∨ u = 8 ∨ u = 9 ∨ u = 10 ∨ u = 11 ∨ u = 12 ∨ u = 13 ∨ u = 14 ∨ u = 15 ∨ u = 16 ∨ u = 17 ∨ u = 18 ∨ u = 19 ∨ u = 20 ∨ u = 21 ∨ u = 22 ∨ u = 23 ∨ u = 24 ∨ u = 25 ∨ u = 26 ∨ u = 27 ∨ u = 28 ∨ u = 29 := by omega
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact ok0615y0
+  · exact ok0615y1
+  · exact ok0615y2
+  · exact ok0615y3
+  · exact ok0615y4
+  · exact ok0615y5
+  · exact ok0615y6
+  · exact ok0615y7
+  · exact ok0615y8
+  · exact ok0615y9
+  · exact ok0615y10
+  · exact ok0615y11
+  · exact ok0615y12
+  · exact ok0615y13
+  · exact ok0615y14
+  · exact ok0615y15
+  · exact ok0615y16
+  · exact ok0615y17
+  · exact ok0615y18
+  · exact ok0615y19
+  · exact ok0615y20
+  · exact ok0615y21
+  · exact ok0615y22
+  · exact ok0615y23
+  · exact ok0615y24
+  · exact ok0615y25
+  · exact ok0615y26
+  · exact ok0615y27
+  · exact ok0615y28
+  · exact ok0615y29
+#print axioms row0615
+end CollatzLocal.Dyad.Debit
+end
